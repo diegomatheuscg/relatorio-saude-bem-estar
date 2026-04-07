@@ -1,0 +1,2 @@
+g++ -std=c++17 -o vigitel_parser vigitel_parser.cpp
+./vigitel_parser seu_arquivo.csv
